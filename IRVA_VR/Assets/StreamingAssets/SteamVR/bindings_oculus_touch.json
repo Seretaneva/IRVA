@@ -130,7 +130,46 @@
           {
             "inputs": {
               "click": {
+                "output": "/actions/default/in/objectselect"
+              }
+            },
+            "mode": "button",
+            "path": "/user/hand/left/input/trigger"
+          },
+          {
+            "inputs": {
+              "click": {
+                "output": "/actions/default/in/objectselect"
+              }
+            },
+            "mode": "button",
+            "path": "/user/hand/right/input/trigger"
+          },
+          {
+            "inputs": {
+              "position": {
+                "output": "/actions/default/in/joystickposition"
+              }
+            },
+            "mode": "joystick",
+            "path": "/user/hand/left/input/joystick"
+          },
+          {
+            "inputs": {
+              "position": {
+                "output": "/actions/default/in/joystickposition"
+              }
+            },
+            "mode": "joystick",
+            "path": "/user/hand/right/input/joystick"
+          },
+          {
+            "inputs": {
+              "click": {
                 "output": "/actions/default/in/interactui"
+              },
+              "touch": {
+                "output": "/actions/default/in/touchtrigger"
               }
             },
             "mode": "button",
@@ -167,6 +206,9 @@
             "inputs": {
               "click": {
                 "output": "/actions/default/in/interactui"
+              },
+              "touch": {
+                "output": "/actions/default/in/touchtrigger"
               }
             },
             "mode": "button",

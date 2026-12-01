@@ -49,6 +49,22 @@ namespace Valve.VR
             }
         }
         
+        public virtual SteamVR_Action_Boolean TouchTrigger
+        {
+            get
+            {
+                return SteamVR_Actions.default_TouchTrigger;
+            }
+        }
+        
+        public virtual SteamVR_Action_Vector2 JoystickPosition
+        {
+            get
+            {
+                return SteamVR_Actions.default_JoystickPosition;
+            }
+        }
+        
         public virtual SteamVR_Action_Pose Pose
         {
             get
@@ -102,6 +118,14 @@ namespace Valve.VR
             get
             {
                 return SteamVR_Actions.default_SnapTurnRight;
+            }
+        }
+        
+        public virtual SteamVR_Action_Boolean ObjectSelect
+        {
+            get
+            {
+                return SteamVR_Actions.default_ObjectSelect;
             }
         }
         
