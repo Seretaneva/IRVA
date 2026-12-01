@@ -1,8 +1,8 @@
 fileFormatVersion: 2
-guid: 9c82398bce8eb28438c2b919280ec0e9
-timeCreated: 1705015006
+guid: 429ed7f9baba084468b117a2294643da
+timeCreated: 1532714322
 licenseType: Store
-DefaultImporter:
+NativeFormatImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
@@ -11,5 +11,5 @@ AssetOrigin:
   productId: 32647
   packageName: SteamVR Plugin
   packageVersion: 2.8.0 (sdk 2.0.10)
-  assetPath: Assets/SteamVR/OpenVRUnityXRPackage/Editor/com.valvesoftware.unity.openvr-1.2.1.tgz
+  assetPath: Assets/SteamVR/InteractionSystem/Samples/Models/Table.prefab
   uploadId: 638640

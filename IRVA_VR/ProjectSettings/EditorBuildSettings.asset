@@ -15,5 +15,7 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 9fc0d4010bbf28b4594072e72b8655ab
   m_configObjects:
+    Unity.XR.OpenVR.Settings: {fileID: 11400000, guid: cf6ec23a640f3904da5eec1fb77446bc, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b7d17380470446a4a905658314a45e98, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 46cd528c628f6d548a8809444d325d6e, type: 2}
   m_UseUCBPForAssetBundles: 0

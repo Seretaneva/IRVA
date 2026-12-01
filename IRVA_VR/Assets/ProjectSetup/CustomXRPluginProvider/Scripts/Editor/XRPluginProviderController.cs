@@ -30,7 +30,7 @@ namespace ProjectSetup.CustomXRPluginProvider.Scripts.Editor
         /// <summary>
         /// Called via [InitializeOnLoad].
         /// </summary>
-        static XRPluginProviderController() => SetupAllXRPluginProviderSettings();
+        static XRPluginProviderController() => EditorApplication.delayCall += SetupAllXRPluginProviderSettings;
 
         /// <summary>
         /// Called when a build is started. Sets the Android or iOS XR plug-in provider.<br/>
@@ -121,7 +121,7 @@ namespace ProjectSetup.CustomXRPluginProvider.Scripts.Editor
         {
             LoadRequiredResources();
             
-            if(pluginProviderData.TargetVR == Utils.TargetVR.None) return;
+            if (pluginProviderData == null || pluginProviderData.TargetVR == Utils.TargetVR.None) return;
             
             InitializeXRSettingsForAllPlatforms();
             

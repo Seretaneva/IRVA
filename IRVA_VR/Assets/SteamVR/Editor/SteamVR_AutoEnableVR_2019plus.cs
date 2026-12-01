@@ -1,4 +1,4 @@
-﻿//======= Copyright (c) Valve Corporation, All rights reserved. ===============
+//======= Copyright (c) Valve Corporation, All rights reserved. ===============
 //
 // Purpose: Prompt developers to use settings most compatible with SteamVR.
 //
@@ -302,6 +302,18 @@ namespace Valve.VR
 
         private static void StartXRInstaller() 
         {
+            const string localOpenVRPackage = "../UnityPackages/com.valvesoftware.unity.openvr-1.2.1.tgz";
+            string packagesDirectory = Path.Combine(Path.GetDirectoryName(Application.dataPath), "Packages");
+            if (File.Exists(Path.Combine(packagesDirectory, localOpenVRPackage)))
+            {
+                if (!SteamVR_Settings.instance.autoEnableVR || addRequest != null)
+                    return;
+
+                addRequest = UnityEditor.PackageManager.Client.Add("file:" + localOpenVRPackage);
+                EditorApplication.update += CheckLocalOpenVRInstall;
+                return;
+            }
+
             Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
             for (int assemblyIndex = 0; assemblyIndex < assemblies.Length; assemblyIndex++)
             {
@@ -317,6 +329,17 @@ namespace Valve.VR
                     }
                 }
             }
+        }
+
+        private static void CheckLocalOpenVRInstall()
+        {
+            if (!addRequest.IsCompleted)
+                return;
+
+            EditorApplication.update -= CheckLocalOpenVRInstall;
+            if (addRequest.Error != null)
+                Debug.LogError("[SteamVR Setup] OpenVR package installation failed: " + addRequest.Error.message);
+            addRequest = null;
         }
     }
 }

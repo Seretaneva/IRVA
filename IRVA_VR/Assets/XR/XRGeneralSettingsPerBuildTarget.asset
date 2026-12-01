@@ -16,7 +16,7 @@ MonoBehaviour:
   m_AutomaticLoading: 0
   m_AutomaticRunning: 0
   m_Loaders:
-  - {fileID: 11400000, guid: e2c36d32c306d714e8dfe4c341b45550, type: 2}
+  - {fileID: 11400000, guid: 3addf5bcfe25258498d0d1b60c278ec2, type: 2}
 --- !u!114 &-5592147112152787388
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91,7 +91,8 @@ MonoBehaviour:
   m_RequiresSettingsUpdate: 0
   m_AutomaticLoading: 0
   m_AutomaticRunning: 0
-  m_Loaders: []
+  m_Loaders:
+  - {fileID: 11400000, guid: 3addf5bcfe25258498d0d1b60c278ec2, type: 2}
 --- !u!114 &7149722472170109586
 MonoBehaviour:
   m_ObjectHideFlags: 0
